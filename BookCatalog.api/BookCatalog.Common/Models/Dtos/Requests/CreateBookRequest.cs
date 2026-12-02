@@ -1,0 +1,14 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace BookCatalog.Common.Models.Dtos.Requests
+{
+    public class CreateBookRequest
+    {
+        [Required]
+        public string Title { get; set; } = string.Empty;
+        [Required]
+        public string Author { get; set; } = string.Empty;
+        [Range(1000, 2026)]
+        public int PublishedYear { get; set; }
+    }
+}
